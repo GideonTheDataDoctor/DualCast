@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DualCast</string>
+    <string name="notif_host_channel">DualCast Host Streaming</string>
+    <string name="notif_listener_channel">DualCast Headphone Playback</string>
+</resources>
